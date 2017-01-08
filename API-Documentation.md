@@ -21,12 +21,12 @@ GET /courses
 ```
 [
   {
-    "credits": "3",
     “id”: 0,
     "semester_id": 0,
     “subject: “CSE”
     “number”: 201,
     “name”: “Intro to Software Engineering”
+    "credits": "3",
   },
   .
   .
@@ -40,8 +40,12 @@ GET /courses/course_id
 ```
 
 {
-  "credits": "3",
   “id”: 0,
+  "semester_id": 0,
+  “subject: “CSE”,
+  “number”: 201,
+  “name”: “Intro to Software Engineering”
+  "credits": "3",
   “sections”: [
     {
       “id”: 323423,
@@ -50,8 +54,8 @@ GET /courses/course_id
       “meets”: [
         {
           “days”: “MWF”,
-          “start_time”: 60,
-          “end_time”: 150,
+          “start_time”: "14:00",
+          “end_time”: "15:50",
           “instructor”: “Ann Sobel”,
           “location”: “BEN 009”,
           "start_date: "2016-08-29",
@@ -65,11 +69,7 @@ GET /courses/course_id
     .
     .
     .
-  ],
-  "semester_id": 0,
-  “subject: “CSE”
-  “number”: 201,
-  “name”: “Intro to Software Engineering”
+  ]
 }
 
 ```
@@ -86,12 +86,12 @@ GET /sections
     “meets”: [
       {
         “days”: “MWF”,
-        “start_time”: 60,
-        “end_time”: 150,
-        “instructor”: “Ann Sobel”,
-        “location”: “BEN 009”,
-        "start_date: "2016-08-29",
-        "end_date": "2016-12-15"
+          “start_time”: "14:00",
+          “end_time”: "15:50",
+          “instructor”: “Ann Sobel”,
+          “location”: “BEN 009”,
+          "start_date: "2016-08-29",
+          "end_date": "2016-12-15"
       },
       .
       .
