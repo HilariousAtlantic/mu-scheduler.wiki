@@ -74,14 +74,19 @@ GET /courses/course_id
 
 ```
 
-GET /sections
+GET /schedules
 
 ```
 
 [
   {
     “id”: 323423,
-    “course_id: “0”,
+    “course_id”: 0,
+    "semester_id": 0,
+    “subject: “CSE”
+    “number”: 201,
+    “name”: “Intro to Software Engineering”
+    "credits": "3",
     “section”: “A”,
     “meets”: [
       {
