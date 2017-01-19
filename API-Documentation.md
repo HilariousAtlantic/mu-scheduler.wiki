@@ -119,9 +119,9 @@ GET /grades
     “id”: 323423,
     “gpa”: 3.78,
     "instructor": "Ann Sobel :(,
-    “season: “Fall”
+    “season: “Fall”,
     “year”: 2016,
-    “subject”: “CSE”
+    “subject”: “CSE”,
     "number": "201",
    }
   .
